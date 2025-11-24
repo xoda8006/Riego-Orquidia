@@ -1,0 +1,61 @@
+body {
+    background-color: #a81717;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+}
+
+/* --- Estilos de Tarjetas (Cards) --- */
+.card {
+    /* Sombra inicial basada en el box-shadow personalizado */
+    box-shadow: 0 4px 6px -1px rgba(235, 21, 21, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    /* Sombra y ligero levantamiento en hover */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+    transform: translateY(-2px);
+}
+
+/* --- Estilos de Iconos --- */
+.icon-svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}
+
+/* --- Estilos de Botones (Primary Button) --- */
+.btn-primary {
+    /* Usamos el color base definido en el CSS para evitar dependencia de @apply en este caso */
+    background-color: #5B8C51; /* 'orchid-primary' */
+    transition: background-color 0.2s, transform 0.1s;
+}
+.btn-primary:hover:not(:disabled) {
+    background-color: #4A7042;
+}
+.btn-primary:active:not(:disabled) {
+    transform: scale(0.98);
+}
+.btn-primary:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* --- Estilos de Modal --- */
+#confirmationModal {
+    z-index: 1000;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+
+/* --- Estilos del Toggle Switch (Originales) --- */
+.toggle-checkbox:checked {
+    /* Mueve el botón del switch a la derecha */
+    @apply translate-x-full border-green-600;
+}
+
+.toggle-checkbox:checked + .toggle-label {
+    /* Cambia el color de fondo del switch cuando está activo (verde de la planta) */
+    @apply bg-orchid-primary; /* Actualizado para usar el nuevo color 'orchid-primary' */
+}
+
